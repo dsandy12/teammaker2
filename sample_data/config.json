@@ -1,0 +1,24 @@
+{
+  "courses":[
+    {
+      "section_number":"tbd",
+      "modality":"campus",
+      "id": 0
+    },
+    {
+      "section_number":"tbd",
+      "modality":"online",
+      "id": 1
+    }
+  ],
+  "proficiencies": [
+    "Artificial Intelligence / Machine Learning",
+    "Embedded Development",
+    "Gaming / Graphics Development",
+    "Mobile Development (Android)",
+    "Mobile Development (iPhone)",
+    "Virtual Reality",
+    "Web Development",
+    "Software Engineering"
+  ]
+}
